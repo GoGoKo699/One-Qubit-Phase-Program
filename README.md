@@ -20,6 +20,12 @@ Run `python3 verification/check.py` with NumPy installed to verify the complete 
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## The failure cost of one lost probe
+
+Erasing one arbitrary probe raises the leading one-qubit failure constant strictly above π. Even revealing the erased bit for the converse leaves a lower bound of 3.17246 to five decimal places.
+
+[Derivation](science/erased-program.md) · [Quantum-Phase-Gate-Erasure](https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Compare the asymptotic failure to unrestricted coherent storage.
 
+**Application.** Use the second path eigenvalue to bound the distortion of a nearly optimal program. [Check the argument](../science/erased-program.md).
+
 [Return to the result](../README.md)
+
+## The failure cost of one lost probe
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, §§2.1–2.3. Use the second path eigenvalue to bound the distortion of a nearly optimal program. Then follow the [joint argument](../science/erased-program.md).
