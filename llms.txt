@@ -1,0 +1,10 @@
+# A phase gate in one qubit
+
+> A single retained qubit with a classical outcome achieves the exact optimum 1/(1+sin(π/(N+1))) for heralded retrieval of a phase gate after N calls.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How do exact branches restrict the phase harmonics?
+- [Learning route](learning/README.md) — What counts as a stored program?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)

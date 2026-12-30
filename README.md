@@ -1,1 +1,25 @@
-# One-Qubit-Phase-Program
+# A phase gate in one qubit
+
+An unknown device adds a phase to the excited level of a qubit. You can call it N times now. The data qubit arrives later. How often can you apply the gate **exactly**, using only one stored qubit and a classical record?
+
+The optimal worst-case success is
+
+```math
+\frac{1}{1+\sin(\pi/(N+1))}.
+```
+
+For N = 32 that is about 91.32%. The protocol uses 33 possible classical labels. With completely unrestricted storage the corresponding optimum is about 96.97%. Both failure probabilities fall in proportion to 1/N. With only classical memory, exact success for an arbitrary continuous phase is zero in the worst case.
+
+A measurement compresses a superposition of different excitation counts into the stored qubit. Its classical outcome introduces a known phase rotation that the receiver can cancel. The herald announces whether the resulting operation on the data is exact, including on inputs entangled with a reference.
+
+## Explore the result
+
+[Model, proof and references](science/result.md) · [Learning route](learning/README.md) · [Verification script](verification/check.py)
+
+Run `python3 verification/check.py` with NumPy installed to verify the complete storage instrument and its successful Choi matrix for five query counts.
+
+[Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
