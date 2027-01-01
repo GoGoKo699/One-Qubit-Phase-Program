@@ -15,3 +15,7 @@ The [scientific account](../science/result.md) explains which results enter the 
 - [Quantum Phase Programming Cost](https://github.com/GoGoKo699/Quantum-Phase-Programming-Cost)
 
 [Learning route](../learning/README.md) · [Overview](../README.md)
+
+## Failure and memory together
+
+[Phase-Gate-Failure-Disturbance](https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance/blob/61445421209c6b48be2018d159321cc0ae6132ef/science/branches.md) tests the rejected data with a reference under unrestricted storage. The [joint calculation](../science/gentle-retrieval.md) retains that test and compares full coefficient matrices to capture the one-qubit restriction. In contrast, [Vidal, Masanes and Cirac](https://arxiv.org/abs/quant-ph/0102037) use further program qubits to correct a failed rotation. Here the receiver must bound damage with the original stored qubit and classical data.

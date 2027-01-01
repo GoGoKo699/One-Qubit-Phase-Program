@@ -74,9 +74,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M28** · Recover the gate and cancel the known phase offset.
 
-**M29** · Verify the successful channel on half a Bell pair numerically.
+**M29** · Verify both flags on half a Bell pair. Explain why correcting the classical phase on rejection would change the [rejected channel](../science/gentle-retrieval.md).
 
-**M30** · Compare the asymptotic failure to unrestricted coherent storage.
+**M30** · Compare the asymptotic failure to unrestricted coherent storage. With positive fixed damage tolerance, derive the limiting ratio of success odds.
 
 **Application.** Use the second path eigenvalue to bound the distortion of a nearly optimal program. [Check the argument](../science/erased-program.md).
 
@@ -85,3 +85,7 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 ## The failure cost of one lost probe
 
 Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, §§2.1–2.3. Use the second path eigenvalue to bound the distortion of a nearly optimal program. Then follow the [joint argument](../science/erased-program.md).
+
+## Checking both flags
+
+Use Watrous, [Chapter 2, §2.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf), to write a Choi matrix for each flag. In [Chapter 3, §3.3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf), connect the completely bounded trace norm to an experiment with a reference. Apply this to the [rejected channel](../science/gentle-retrieval.md). Its populations pass unchanged. Why does the sign of a Bell superposition detect the whole damage? Test the answer with [the instrument check](../verification/check_gentle.py).

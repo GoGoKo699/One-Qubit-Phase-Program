@@ -8,3 +8,5 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+For a conditional bound on rejected data after lossless training, read science/gentle-retrieval.md. See verification/check_gentle.py for the two-channel Choi calculation.
