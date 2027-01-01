@@ -26,6 +26,12 @@ Erasing one arbitrary probe raises the leading one-qubit failure constant strict
 
 [Derivation](science/erased-program.md) · [Quantum-Phase-Gate-Erasure](https://github.com/GoGoKo699/Quantum-Phase-Gate-Erasure)
 
+## Protecting the data on rejection
+
+What if the receiver must give the data back in good condition when retrieval fails? With one qubit retained after N calls and free classical records, optimal exact success odds are 2√(δ(1−δ))/sin(π/(N+1)). Here δ ranges from zero to one half and bounds the conditional half-diamond distance to identity after recovery and discarding the program and records. This assumes one later input and no erasures.
+
+[Phase-Gate-Failure-Disturbance](https://github.com/GoGoKo699/Phase-Gate-Failure-Disturbance) supplies the test on rejected data. Applying it in the memory-dependent basis gives the sharp bound. The [two-row instrument](science/gentle-retrieval.md) meets it with a conditional sign flip of probability δ. [Check both channels](verification/check_gentle.py) on a Bell input.
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
